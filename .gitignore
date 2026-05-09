@@ -1,0 +1,12 @@
+node_modules/
+output/
+logs/
+config.json
+*.exe
+EdgePlaywright/
+temp/
+snapshots/
+__pycache__/
+*.pyc
+.env
+slicer_audit.log

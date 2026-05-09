@@ -1,0 +1,20 @@
+<config>
+    <!-- Storage Type: 'lakehouse' or 'sharepoint' -->
+    <storagetype>sharepoint</storagetype>
+
+    <!-- SharePoint Configuration -->
+    <sharepoint>
+        <siteurl>https://your-org.sharepoint.com/teams/YourTeam</siteurl>
+        <folderpath>Reports/SlicerAudit</folderpath>
+        <csv>reports.csv</csv>
+    </sharepoint>
+
+    <!-- Browser and Driver Configuration -->
+    <driverpath>./msedgedriver.exe</driverpath>
+    <edgeprofilepath></edgeprofilepath>
+
+    <!-- Report Processing Options -->
+    <!-- Comma-separated 0-based indices of reports to audit, or leave empty for all -->
+    <reports></reports>
+    <capturefiltersstate>False</capturefiltersstate>
+</config>
